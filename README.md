@@ -8,7 +8,7 @@ A port of the Fabric mod [TweakerMore](https://modrinth.com/mod/tweakermore) by 
 
 **This is a 1:1 port, not a lookalike.** It is translated from the original mod's own source code, not a new mod inspired by it. The goal is that you get the same mod people play on Fabric: the same features, the same screens and the same settings. Anything that still differs is listed under [Differences from the Fabric mod](#differences-from-the-fabric-mod).
 
-![Shulker box hints on the hotbar and in the inventory](screenshots/inv.jpg)
+![Signal strength, crop growth and contents, right on the blocks](screenshots/info.gif)
 
 ## Download
 
@@ -54,8 +54,11 @@ It is a long list of switches. After you install it, nothing changes until you t
 
 Taken in game with this port, on Minecraft 26.4.1.
 
-![Info view over containers](screenshots/world.jpg)
-*Info view over containers*
+![Numbers on crops, comparator and hopper](screenshots/containers.jpg)
+*Numbers on crops, comparator and hopper*
+
+![Shulker boxes show what they hold](screenshots/inv.jpg)
+*Shulker boxes show what they hold*
 
 ![The settings screen](screenshots/config.jpg)
 *The settings screen*
