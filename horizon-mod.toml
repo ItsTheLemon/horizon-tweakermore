@@ -1,6 +1,6 @@
 id = "tweakermore"
 name = "TweakerMore"
-version = "3.34.0-h1"
+version = "3.34.0-h2"
 authors = ["Fallen_Breath (original)", "ItsTheLemon (Horizon port)"]
 license = "LGPL-3.0"
 api = "0.2"
