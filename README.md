@@ -14,6 +14,7 @@ A port of the Fabric mod [TweakerMore](https://modrinth.com/mod/tweakermore) by 
 
 | Minecraft | Made for | Release | File |
 | --- | --- | --- | --- |
+| **26.4.1** | Horizon Nightly 2026-12-25 (`0342a42`) | [3.34.0-h3](https://github.com/ItsTheLemon/horizon-tweakermore/releases/tag/v3.34.0-h3) | [tweakermore-3.34.0-h3.hmod](https://github.com/ItsTheLemon/horizon-tweakermore/releases/download/v3.34.0-h3/tweakermore-3.34.0-h3.hmod) |
 | **26.4.1** | Horizon Nightly 2026-12-24 (`ee172b7`) | [3.34.0-h2](https://github.com/ItsTheLemon/horizon-tweakermore/releases/tag/v3.34.0-h2) | [tweakermore-3.34.0-h2.hmod](https://github.com/ItsTheLemon/horizon-tweakermore/releases/download/v3.34.0-h2/tweakermore-3.34.0-h2.hmod) |
 | **26.3** | Horizon Nightly 2026-12-20 (`c666da0`) | [3.34.0-26.3-h2](https://github.com/ItsTheLemon/horizon-tweakermore/releases/tag/v3.34.0-26.3-h2) | [tweakermore-3.34.0-26.3-h2.hmod](https://github.com/ItsTheLemon/horizon-tweakermore/releases/download/v3.34.0-26.3-h2/tweakermore-3.34.0-26.3-h2.hmod) |
 

@@ -1,6 +1,6 @@
 id = "tweakermore"
 name = "TweakerMore"
-version = "3.34.0-h2"
+version = "3.34.0-h3"
 authors = ["Fallen_Breath (original)", "ItsTheLemon (Horizon port)"]
 license = "LGPL-3.0"
 api = "0.2"
@@ -17,7 +17,7 @@ tweakeroo = { version = "^0.30.2-h1", optional = true }
 
 [native]
 game = "26.4.1"
-horizon = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
+horizon = "0342a42bd8279d6d5ba4b06ef6f3271b797f5667"
 mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 # schematicProPlace, autoPickSchematicBlock, schematicBlockPlacementRestriction: the click, and the game's side of it.
